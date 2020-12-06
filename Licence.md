@@ -14,8 +14,3 @@ I always respect others intellectual property and I expect people to respect min
 
 # Educative usage:
 Feel free to open the mod files to educate yourself of course. Don't hesitate to contact me if you need assistance for your own project. I am always willing to help and record video tutorials.
-
-# Other mods compatiblity :
-* You are an author ? Contact me and I will happily work with you on a compatibility patch. Our mods will work seamlessly in respect of each other intellectual property and the community will benefit greatly from it.
-
-* You are a player and the mod conflicts with another mod ? Don't hesitate to report it and ask the other mod author to contact me.
