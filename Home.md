@@ -1,1 +1,12 @@
-Welcome to the CommunityFlavorPack wiki!
+Welcome to the Community Flavor Pack wiki!
+
+# Troubleshooting
+* [General issue guide](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Troubleshooting)
+* [CK3 Launcher issue](https://github.com/ElTyranos/CommunityFlavorPack/wiki/CK3-Launcher-issue)
+* [Why are achievements not working ?](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Why-are-achievements-not-working-%3F)
+
+# Modders guides
+* [Edited vanilla files](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Edited-vanilla-files)
+
+# Useful info
+* [Licence](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Licence)
