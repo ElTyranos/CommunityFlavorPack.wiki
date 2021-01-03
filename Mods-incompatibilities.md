@@ -1,4 +1,3 @@
-# Other mods incompatibilities
 Several common issues should trigger your "mod incompatibility" warning light
 * I see plenty naked characters.
 * There are missing CFP assets in the barbershop when you have several mods running.
