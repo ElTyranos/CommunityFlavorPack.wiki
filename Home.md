@@ -2,6 +2,7 @@ Welcome to the Community Flavor Pack wiki!
 
 # Troubleshooting
 * [General issue guide](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Troubleshooting)
+* [Steam Workshop : force reinstall](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Steam-workshop-:-force-reinstall)
 * [CK3 Launcher issue](https://github.com/ElTyranos/CommunityFlavorPack/wiki/CK3-Launcher-issue)
 * [Why are achievements not working ?](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Why-are-achievements-not-working-%3F)
 
