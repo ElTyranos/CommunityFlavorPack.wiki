@@ -3,12 +3,12 @@ Editing these files in your mod without compatibility patch will lead to...
 
 # In common\genes folder
 AI won't be able to wear what `portrait_modifiers` asks it to wear because groups of the last loaded mod will  overwrite the groups of the other one.
-`common\genes\02_genes_accessories_hairstyles.txt`
-`common\genes\03_genes_accessories_beards.txt`
-`common\genes\05_genes_special_accessories_clothes.txt`
-`common\genes\06_genes_special_accessories_headgear.txt`
-`common\genes\07_genes_special_accessories_misc.txt`
-`common\genes\08_genes_special_visual_traits.txt`
+> common\genes\02_genes_accessories_hairstyles.txt
+> common\genes\03_genes_accessories_beards.txt
+> common\genes\05_genes_special_accessories_clothes.txt
+> common\genes\06_genes_special_accessories_headgear.txt
+> common\genes\07_genes_special_accessories_misc.txt
+> common\genes\08_genes_special_visual_traits.txt
 
 # In gfx folder
 ## In units
