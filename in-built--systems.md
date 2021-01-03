@@ -14,4 +14,5 @@ _NB: This does not return any "missing trigger" error if CFP is not loaded. Howe
 
 # Artifacts triggers
 CFP has an in-built artifact system which you can catch to make your own mod compatible with CFP. Currently, only historical artefacts are setup.
+
 You can find all informations in : `\common\scripted_triggers\CFP_artifacts_triggers.txt`
