@@ -9,6 +9,7 @@ cfp_loaded_checker = {
 ```
 
 You can then use this trigger at your convenience in your code.
+
 _NB: This does not return any "missing trigger" error if CFP is not loaded. However, you should not use `cfp_is_loaded = yes` alone._
 
 # Artifacts triggers
