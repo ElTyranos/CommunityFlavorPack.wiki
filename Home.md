@@ -7,7 +7,7 @@ Welcome to the Community Flavor Pack wiki!
 * [Why are achievements not working ?](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Why-are-achievements-not-working-%3F)
 
 # Modders guides
-* [In-built systems](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Edited-vanilla-files)
+* [In-built systems](https://github.com/ElTyranos/CommunityFlavorPack/wiki/in-built--systems)
 * [Edited vanilla files](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Edited-vanilla-files)
 
 # Useful info
