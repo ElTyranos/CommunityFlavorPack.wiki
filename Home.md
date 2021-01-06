@@ -1,9 +1,14 @@
 Welcome to the Community Flavor Pack wiki!
 
 # Troubleshooting
+## Compatibility
 * [Mods incompatibility (aka "I see naked characters")](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Mods-incompatibilities)
+* [Other mods known (in)compatibilities](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Known-(in)compatibilities)
+## Files management
 * [Steam Workshop : force reinstall](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Steam-workshop-:-force-reinstall)
-* [CK3 Launcher issue](https://github.com/ElTyranos/CommunityFlavorPack/wiki/CK3-Launcher-issue)
+* [CK3 Launcher re-init](https://github.com/ElTyranos/CommunityFlavorPack/wiki/CK3-Launcher-issue)
+
+# FAQ
 * [Why are achievements not working ?](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Why-are-achievements-not-working-%3F)
 
 # Modders guides
