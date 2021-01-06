@@ -1,5 +1,5 @@
 # Modular compatibility
-_These mods with CFP, and also without. CFP will enhance mod's experience_
+_These mods work with CFP, and also without. CFP will enhance mod's experience._
 * [Way of  Kings : Artifact module](https://steamcommunity.com/sharedfiles/filedetails/?id=2338100388) : CFP must be loaded first. Historical artifacts of this mod will be displayed on characters when equipped if you run CFP alongside.
 
 # Unmodular compatibility
