@@ -17,6 +17,8 @@ _These mods require CFP to work_
 _These mods are known to break CFP_
 * Vanilla Targaryens
 * Jewish Flavor
+* Sunset invasion
+* All Genes Unlocked - Ruler Designer
 
 # More mods
 _You are a modder and want your mod listed here ?_
