@@ -1,6 +1,8 @@
-« Community Flavor Pack » is refered as « the mod ».
+Disclaimer: I always respect others intellectual property and I expect people to respect mine. Therefore, unless specific written agreement from me, please stick to the following licence.
 
-I always respect others intellectual property and I expect people to respect mine. Therefore,  unless specific written agreement from me, please stick to the following licence.
+***
+
+« Community Flavor Pack » is refered as « the mod ».
 
 # Licence:
 * No diffusion : you can't take the mod content and redistribute it, even partially.
