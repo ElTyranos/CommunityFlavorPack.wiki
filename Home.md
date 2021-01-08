@@ -10,6 +10,7 @@ Welcome to the Community Flavor Pack wiki!
 
 # FAQ
 * [Why are achievements not working ?](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Why-are-achievements-not-working-%3F)
+* [Why are armors clipping ?](https://github.com/ElTyranos/CommunityFlavorPack/issues/29)
 
 # Modders guides
 * [In-built systems](https://github.com/ElTyranos/CommunityFlavorPack/wiki/in-built--systems)
