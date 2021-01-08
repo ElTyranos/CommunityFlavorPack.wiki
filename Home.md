@@ -17,3 +17,4 @@ Welcome to the Community Flavor Pack wiki!
 
 # Useful info
 * [Licence](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Licence)
+* [Credits](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Credits)
