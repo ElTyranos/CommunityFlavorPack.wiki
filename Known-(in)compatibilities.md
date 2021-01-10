@@ -8,9 +8,10 @@ _[B] CFP must run before. [A] CFP must run after. [N] Load order does not matter
 
 # Unmodular compatibility
 _You need a compatibility patch_
-* [Lord of the Kings](https://steamcommunity.com/sharedfiles/filedetails/?id=2285426127)
-* [Genetic beautification](https://steamcommunity.com/sharedfiles/filedetails/?id=2245353882)
 * [Chinese headgear and clothing Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=2278610819)
+* [Genetic beautification](https://steamcommunity.com/sharedfiles/filedetails/?id=2245353882)
+* [Lord of the Kings](https://steamcommunity.com/sharedfiles/filedetails/?id=2285426127)
+* Princes of Darkness : _release expected soon_
 
 # CFP dependency
 _These mods require CFP to work_
