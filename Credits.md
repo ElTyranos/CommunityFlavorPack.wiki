@@ -3,7 +3,7 @@
 * safran
 
 ## 2D Artists
-* Atral
+Atral
 
 ## Historical advisors
 Darnokthemage, Yum Thancc
