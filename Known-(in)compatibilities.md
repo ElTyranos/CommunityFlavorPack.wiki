@@ -2,9 +2,13 @@
 _These mods work with CFP, and also without. CFP will enhance mod's experience._
 * [Fullscreen Barbershop](https://steamcommunity.com/sharedfiles/filedetails/?id=2220326926) [N] : new background images from CFP will be available in Fullscreen Barbershop.
 * [Way of  Kings : Artifact module](https://steamcommunity.com/sharedfiles/filedetails/?id=2338100388) [B] : Historical artifacts of this mod will be displayed on characters when equipped.
+
 _[B] CFP must run before._
+
 _[A] CFP must run after._
+
 _[N] Load order does not matter._
+
 
 # Unmodular compatibility
 _You need a compatibility patch_
