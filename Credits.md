@@ -6,15 +6,10 @@
 * Atral
 
 ## Historical advisors
-* Darnokthemage
-* Yum Thancc
+Darnokthemage, Yum Thancc
 
 ## Translators
-* German: Jadyv, Tada-Kunただ
-* Spanish: Pastaboi, zoosant el suevo
-* Russian: Jeg0r
-* Chinese: [N菌汉化](https://steamcommunity.com/id/Mochi_Fish/myworkshopfiles/?appid=1158310)
-* Korean: [크번빌](https://steamcommunity.com/profiles/76561198119968654/myworkshopfiles/?appid=1158310)
+Jadyv, Tada-Kunただ, Pastaboi, zoosant el suevo, Jeg0r, [N菌汉化](https://steamcommunity.com/id/Mochi_Fish/myworkshopfiles/?appid=1158310), [크번빌](https://steamcommunity.com/profiles/76561198119968654/myworkshopfiles/?appid=1158310)
 
 ## External contractors
 [Juan Pinto](https://www.artstation.com/juan_pinto), [Arthur Pin](https://www.artstation.com/loutre), [Andrew Baxter](https://www.artstation.com/bax498)
