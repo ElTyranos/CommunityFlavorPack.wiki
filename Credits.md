@@ -11,4 +11,4 @@ Jadyv, Tada-Kunただ, Pastaboi, zoosant el suevo, Jeg0r, [N菌汉化](https://s
 JƟЯDΛИ, Boyed244, Markus R., Guillem R. ninjacorn, 𝕹𝕲𝕰 𝖎𝖘 𝖌𝖔𝖔𝖉, DeltaCortis, Extourned, hoover2701, Overlich, rimbaud82, Lascalov, Arno Schnitzelnegger, Auriac, [One Proud Bavarian](https://www.youtube.com/channel/UCtTqRL3pJ355Ec_W0afyKrA), Christoph L., Bax
 
 ## Retired contributors
-Safran
+Safran (3D)
