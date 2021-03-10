@@ -11,4 +11,4 @@ JƟЯDΛИ, Boyed244, Markus R., Guillem R. ninjacorn, 𝕹𝕲𝕰 𝖎𝖘 �
 Safran (3D)
 
 ## External contractors
-[Juan Pinto](https://www.artstation.com/juan_pinto), [Arthur Pin](https://www.artstation.com/loutre), [Brice Roussillon](http://briceroussillon.fr/), [Marko Tatalovic](https://www.artstation.com/fuxna)
+[Juan Pinto](https://www.artstation.com/juan_pinto) (2D), [Arthur Pin](https://www.artstation.com/loutre) (3D), [Brice Roussillon](http://briceroussillon.fr/) (3D), [Marko Tatalovic](https://www.artstation.com/fuxna) (3D).
