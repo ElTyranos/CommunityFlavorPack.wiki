@@ -13,7 +13,7 @@ Welcome to the Community Flavor Pack wiki!
 * [Game rules: how to hide something I don't like to see](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Game-Rules)
 * [Why are armors clipping ?](https://github.com/ross-g/io_pdx_mesh/issues/16)
 * I see naked people : [Force re-install](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Steam-workshop-:-force-reinstall) or [Mods incompatibility](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Mods-incompatibilities)
-* I see naked people : [Force re-install](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Steam-workshop-:-force-reinstall)
+* I see bald people : [Force re-install](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Steam-workshop-:-force-reinstall)
 * Mod does not start : [CK3 Launcher re-init](https://github.com/ElTyranos/CommunityFlavorPack/wiki/CK3-Launcher-issue)
 
 # Modders guides
