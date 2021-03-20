@@ -1,6 +1,6 @@
 Welcome to the Community Flavor Pack wiki!
 
-# FAQ
+# Frequently Asked Question
 * [Why are achievements not working ?](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Why-are-achievements-not-working-%3F)
 * [Game rules: how to hide something I don't like to see](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Game-Rules)
 * [Why are armors clipping ?](https://github.com/ross-g/io_pdx_mesh/issues/16)
