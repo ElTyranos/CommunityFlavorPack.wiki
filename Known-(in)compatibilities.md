@@ -19,7 +19,6 @@ _You need a compatibility patch_
 _These mods require CFP to work_
 * [Clothing tweaks](https://steamcommunity.com/sharedfiles/filedetails/?id=2227975248)
 * [CFP Italian translation](https://steamcommunity.com/sharedfiles/filedetails/?id=2337681225)
-* [CFP Italian translation](https://steamcommunity.com/sharedfiles/filedetails/?id=2337681225)
 * [Vikings: Portraits Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=2435334531)
 * [Vikings: Tale of Ragnar Lodbrok](https://steamcommunity.com/sharedfiles/filedetails/?id=2378311205)
 * [The last kingdom](https://steamcommunity.com/sharedfiles/filedetails/?id=2399201494)
