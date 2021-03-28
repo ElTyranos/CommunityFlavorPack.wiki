@@ -6,6 +6,13 @@ Welcome to the Community Flavor Pack wiki!
 * [Why are armors clipping ?](https://github.com/ross-g/io_pdx_mesh/issues/16)
 * I see **naked** and/or **bald** people : [Force re-install](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Steam-workshop-:-force-reinstall) or [Mods incompatibility](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Mods-incompatibilities)
 * Mod does not start : [CK3 Launcher re-init](https://github.com/ElTyranos/CommunityFlavorPack/wiki/CK3-Launcher-issue)
+* [What do icon colors in the barbershop mean?](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Expanded-Barbershop)
+
+# Included Systems
+* [Expanded Barbershop](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Expanded-Barbershop)
+_* Hair Loss_
+_* Innovation Unlocks_
+_* New Game Rules_
 
 # Troubleshooting
 ### Compatibility
