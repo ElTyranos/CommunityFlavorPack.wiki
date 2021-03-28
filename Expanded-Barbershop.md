@@ -1,3 +1,7 @@
+# New categories
+_Soon (tm)_
+
+# Default behaviour
 _Soon (tm)_
 
 # Color code
