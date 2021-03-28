@@ -2,7 +2,6 @@ Welcome to the Community Flavor Pack wiki!
 
 # Frequently Asked Question
 * [Why are achievements not working ?](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Why-are-achievements-not-working-%3F)
-* [Game rules: how to hide something I don't like to see](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Game-Rules)
 * [Why are armors clipping ?](https://github.com/ross-g/io_pdx_mesh/issues/16)
 * I see **naked** and/or **bald** people : [Force re-install](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Steam-workshop-:-force-reinstall) or [Mods incompatibility](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Mods-incompatibilities)
 * Mod does not start : [CK3 Launcher re-init](https://github.com/ElTyranos/CommunityFlavorPack/wiki/CK3-Launcher-issue)
@@ -12,7 +11,7 @@ Welcome to the Community Flavor Pack wiki!
 * [Expanded Barbershop](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Expanded-Barbershop)
 * _Hair Loss_
 * _Innovation Unlocks_
-* _New Game Rules_
+* [New Game Rules](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Game-Rules)
 
 # Troubleshooting
 ### Compatibility
