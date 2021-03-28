@@ -10,9 +10,9 @@ Welcome to the Community Flavor Pack wiki!
 
 # Included Systems
 * [Expanded Barbershop](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Expanded-Barbershop)
-_* Hair Loss_
-_* Innovation Unlocks_
-_* New Game Rules_
+* _Hair Loss_
+* _Innovation Unlocks_
+* _New Game Rules_
 
 # Troubleshooting
 ### Compatibility
