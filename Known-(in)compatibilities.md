@@ -28,6 +28,7 @@ _These mods are known to break CFP_
 * Vanilla Targaryens
 * Jewish Flavor
 * All Genes Unlocked - Ruler Designer
+* Immersive Duels
 
 # More mods
 _You are a modder and want your mod listed here ?_
