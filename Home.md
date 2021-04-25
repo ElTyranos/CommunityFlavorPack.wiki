@@ -1,6 +1,7 @@
 Welcome to the Community Flavor Pack wiki!
 
 # Frequently Asked Question
+* [How do I make a suggestion ?](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Suggestions)
 * [Why are achievements not working ?](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Why-are-achievements-not-working-%3F)
 * [Why are armors clipping ?](https://github.com/ross-g/io_pdx_mesh/issues/16)
 * I see **naked** and/or **bald** people : [Force re-install](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Steam-workshop-:-force-reinstall) or [Mods incompatibility](https://github.com/ElTyranos/CommunityFlavorPack/wiki/Mods-incompatibilities)
